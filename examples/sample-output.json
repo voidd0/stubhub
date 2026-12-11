@@ -1,0 +1,38 @@
+[
+  {
+    "eventId": "162104785",
+    "eventName": "Toronto Blue Jays at New York Yankees (Home Opener)",
+    "startDate": "Mar 25 2027",
+    "startTime": "1:35 PM",
+    "venueName": "Yankee Stadium",
+    "venueCity": "Bronx",
+    "venueLocation": "Bronx, NY, USA",
+    "minPriceDisplay": null,
+    "hasActiveListings": true,
+    "url": "https://www.stubhub.com/new-york-yankees-bronx-tickets-3-25-2027/event/162104785/"
+  },
+  {
+    "eventId": "162465022",
+    "eventName": "Gianni Blu",
+    "startDate": "2026-12-10",
+    "startTime": "05:00 UTC",
+    "venueName": null,
+    "venueCity": null,
+    "venueLocation": null,
+    "minPriceDisplay": null,
+    "hasActiveListings": false,
+    "url": "https://www.stubhub.com/gianni-blu-miami-tickets-12-10-2026/event/162465022/"
+  },
+  {
+    "eventId": "162104792",
+    "eventName": "Toronto Blue Jays at New York Yankees",
+    "startDate": "Mar 27 2027",
+    "startTime": "1:35 PM",
+    "venueName": "Yankee Stadium",
+    "venueCity": "Bronx",
+    "venueLocation": "Bronx, NY, USA",
+    "minPriceDisplay": null,
+    "hasActiveListings": true,
+    "url": "https://www.stubhub.com/new-york-yankees-bronx-tickets-3-27-2027/event/162104792/"
+  }
+]
